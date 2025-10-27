@@ -1,1 +1,1 @@
-# Aganitha-Tasks-Book-finder
+# Aganitha-Tasks-Book-finderBook Finder is a simple and responsive React web application that allows users to search for books by title using the Open Library API. It displays book details including the title, author, publication year, ISBN, and cover image. The app is built using React + Vite for fast development and a clean UI.
